@@ -1,0 +1,9 @@
+*.elf
+*.smdh
+build/
+cia_build/
+tests/autotest.3dsx
+__pycache__/
+
+assets/gfx/
+tests/routes/
