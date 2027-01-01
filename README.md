@@ -51,6 +51,12 @@ Your Beta 0.9 level progress is kept.
 2. Install it using a compatible CIA installer.
 3. Launch Run 1 from your HOME Menu.
 
+**QR code (modded 3DS with FBI)**
+
+In FBI choose Remote Install, then Scan QR Code, and point the camera at this:
+
+<img src="cia-qr-code.png" alt="QR code for the 1.0 CIA download" width="260">
+
 **3DSX Version**
 1. Download `Run1_2008_3DS.3dsx`.
 2. Place it in the `/3ds/` folder on your SD card.
